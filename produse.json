@@ -1,0 +1,186 @@
+[
+  {
+    "id": 101,
+    "nume": "Pizza Margherita",
+    "categorie": "pizza",
+    "pret": 34.0,
+    "descriere": "Sos de roșii, mozzarella, busuioc proaspăt și ulei de măsline extravirgin.",
+    "imagine": "public/images/101-margherita.webp"
+  },
+  {
+    "id": 102,
+    "nume": "Pizza Diavola",
+    "categorie": "pizza",
+    "pret": 38.0,
+    "descriere": "Sos de roșii, mozzarella, salam picant, ardei iute și oregano.",
+    "imagine": "public/images/102-diavola.webp"
+  },
+  {
+    "id": 103,
+    "nume": "Pizza Quattro Formaggi",
+    "categorie": "pizza",
+    "pret": 41.0,
+    "descriere": "Sos alb, mozzarella, gorgonzola, parmezan și brie.",
+    "imagine": "public/images/103-quattro-formaggi.webp"
+  },
+  {
+    "id": 104,
+    "nume": "Pizza Capricciosa",
+    "categorie": "pizza",
+    "pret": 39.5,
+    "descriere": "Sos de roșii, mozzarella, șuncă, ciuperci champignon, anghinare și măsline kalamata.",
+    "imagine": "public/images/104-capricciosa.webp"
+  },
+  {
+    "id": 105,
+    "nume": "Pizza Prosciutto e Funghi",
+    "categorie": "pizza",
+    "pret": 37.5,
+    "descriere": "Sos de roșii, mozzarella, prosciutto cotto, ciuperci proaspete și oregano.",
+    "imagine": "public/images/105-prosciutto-funghi.webp"
+  },
+  {
+    "id": 106,
+    "nume": "Pizza Quattro Stagioni",
+    "categorie": "pizza",
+    "pret": 42.0,
+    "descriere": "Sos de roșii, mozzarella, salam, șuncă, ciuperci, măsline negre și anghinare.",
+    "imagine": "public/images/106-quattro-stagioni.webp"
+  },
+  {
+    "id": 201,
+    "nume": "Paste Carbonara",
+    "categorie": "pasta",
+    "pret": 36.0,
+    "descriere": "Paste, guanciale, ou, parmezan și piper negru.",
+    "imagine": "public/images/201-carbonara.webp"
+  },
+  {
+    "id": 202,
+    "nume": "Paste Arrabbiata",
+    "categorie": "pasta",
+    "pret": 32.5,
+    "descriere": "Paste, sos de roșii picant, usturoi, ardei iute și pătrunjel.",
+    "imagine": "public/images/202-arrabbiata.webp"
+  },
+  {
+    "id": 203,
+    "nume": "Paste Bolognese",
+    "categorie": "pasta",
+    "pret": 37.0,
+    "descriere": "Tagliatelle, ragù lent de vită cu roșii, legume, ierburi aromatice și parmezan.",
+    "imagine": "public/images/203-bolognese.webp"
+  },
+  {
+    "id": 204,
+    "nume": "Paste Quattro Formaggi",
+    "categorie": "pasta",
+    "pret": 39.0,
+    "descriere": "Penne în sos cremos de gorgonzola, parmezan, mozzarella și pecorino.",
+    "imagine": "public/images/204-quattro-formaggi-paste.webp"
+  },
+  {
+    "id": 205,
+    "nume": "Paste Pesto Genovese",
+    "categorie": "pasta",
+    "pret": 35.0,
+    "descriere": "Spaghetti, sos pesto de busuioc proaspăt, muguri de pin, parmezan și roșii cherry.",
+    "imagine": "public/images/205-pesto-genovese.webp"
+  },
+  {
+    "id": 301,
+    "nume": "Salată Caesar",
+    "categorie": "salad",
+    "pret": 30.0,
+    "descriere": "Salată romaine, piept de pui, crutoane, parmezan și dressing Caesar.",
+    "imagine": "public/images/301-caesar.webp"
+  },
+  {
+    "id": 302,
+    "nume": "Salată Caprese",
+    "categorie": "salad",
+    "pret": 29.0,
+    "descriere": "Mozzarella de bivoliță, roșii proaspete, busuioc, cremă de oțet balsamic și ulei de măsline extravirgin.",
+    "imagine": "public/images/302-caprese.webp"
+  },
+  {
+    "id": 303,
+    "nume": "Salată Grecească",
+    "categorie": "salad",
+    "pret": 28.5,
+    "descriere": "Roșii, castraveți, ardei gras, ceapă roșie, măsline kalamata, brânză feta și oregano.",
+    "imagine": "public/images/303-greceasca.webp"
+  },
+  {
+    "id": 304,
+    "nume": "Salată cu Ton",
+    "categorie": "salad",
+    "pret": 32.0,
+    "descriere": "Mix de salată verde, ton, ou fiert, porumb, ceapă roșie, măsline și dressing cu lămâie.",
+    "imagine": "public/images/304-ton.webp"
+  },
+  {
+    "id": 401,
+    "nume": "Limonadă",
+    "categorie": "drinks",
+    "pret": 16.0,
+    "descriere": "Limonadă naturală cu lămâie, mentă și miere.",
+    "imagine": "public/images/401-limo.webp"
+  },
+  {
+    "id": 402,
+    "nume": "Limonadă cu Căpșuni",
+    "categorie": "drinks",
+    "pret": 18.5,
+    "descriere": "Limonadă proaspătă cu lămâie, piure de căpșuni, mentă și gheață.",
+    "imagine": "public/images/402-limo-capsuni.webp"
+  },
+  {
+    "id": 403,
+    "nume": "Apă Minerală",
+    "categorie": "drinks",
+    "pret": 10.0,
+    "descriere": "Apă minerală carbogazoasă sau plată la sticlă de 500 ml, servită rece.",
+    "imagine": "public/images/403-apa.webp"
+  },
+  {
+    "id": 404,
+    "nume": "Espresso",
+    "categorie": "drinks",
+    "pret": 11.0,
+    "descriere": "Espresso clasic din boabe 100% arabica, cu cremă bogată și aromă intensă.",
+    "imagine": "public/images/404-espresso.webp"
+  },
+  {
+    "id": 405,
+    "nume": "Fresh de Portocale",
+    "categorie": "drinks",
+    "pret": 19.0,
+    "descriere": "Suc natural stors la rece din portocale proaspete, fără zahăr adăugat.",
+    "imagine": "public/images/405-fresh-portocale.webp"
+  },
+  {
+    "id": 501,
+    "nume": "Tiramisu",
+    "categorie": "dessert",
+    "pret": 26.0,
+    "descriere": "Pișcoturi înmuiate în espresso, cremă fină de mascarpone și pudră de cacao.",
+    "imagine": "public/images/501-tiramisu.webp"
+  },
+  {
+    "id": 502,
+    "nume": "Panna Cotta",
+    "categorie": "dessert",
+    "pret": 24.0,
+    "descriere": "Cremă delicată de smântână cu vanilie, servită cu coulis de fructe de pădure.",
+    "imagine": "public/images/502-panna-cotta.webp"
+  },
+  {
+    "id": 503,
+    "nume": "Lava Cake",
+    "categorie": "dessert",
+    "pret": 28.0,
+    "descriere": "Prăjitură caldă de ciocolată cu interior lichid, servită cu o cupă de înghețată de vanilie.",
+    "imagine": "public/images/503-lava-cake.webp"
+  }
+]

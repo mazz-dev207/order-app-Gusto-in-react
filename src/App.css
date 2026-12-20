@@ -8,11 +8,17 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  min-width: 1200px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 20px;
+  gap: 20px;
+  box-sizing: border-box;
 }
-nav svg {
+nav > svg,
+nav > a > svg {
   width: 150px;
-  height: 100px;
+  height: auto;
+  flex-shrink: 0;
 }
 .search-bar {
   display: flex;
@@ -55,4 +61,36 @@ nav svg {
 .cart-icon {
   color: #f0f0f0;
   margin-left: 5px;
+  cursor: pointer;
+}
+.types {
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 20px;
+  box-sizing: border-box;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  margin: 30px auto 0;
+}
+.types button {
+  all: unset;
+  background-color: #ffffff;
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+  color: #4a4a4a;
+  font-weight: 600;
+  border: 1px solid #e13e28;
+}
+.types button.active {
+  background-color: #e13e28;
+  color: #ffff;
+}
+.types button:hover {
+  transform: translateY(-2px);
+  transition: all 0.2s ease-in-out;
+  background-color: #e13e28;
+  color: #ffff;
 }
