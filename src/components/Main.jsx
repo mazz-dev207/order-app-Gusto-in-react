@@ -1,11 +1,26 @@
-function Categories() {
-  const categories = ["Toate", "Pizza", "Burgeri", "Paste", "Deserturi"];
+import { useState } from "react";
+
+function Categories({ activeCategory, handleCategoryClick }) {
+  const categories = [
+    { id: "all", nume: "Toate" },
+    { id: "pizza", nume: "Pizza" },
+    { id: "pasta", nume: "Paste" },
+    { id: "dessert", nume: "Deserturi" },
+    { id: "burger", nume: "Bugeri" },
+    { id: "drinks", nume: "Bauturi" },
+    { id: "salad", nume: "Salate" },
+  ];
 
   return (
     <section className="types" aria-label="Categorii de preparate">
       {categories.map((category) => (
-        <button key={category} type="button">
-          {category}
+        <button
+          key={category.id}
+          type="button"
+          className={activeCategory === category.id ? "active" : ""}
+          onClick={() => handleCategoryClick(category.id)}
+        >
+          {category.nume}
         </button>
       ))}
     </section>
@@ -37,10 +52,21 @@ function CardComponent({ products }) {
 }
 
 export default function Main({ products }) {
+  const [activeCategory, setActiveCategory] = useState("all");
+  function handleCategoryClick(category) {
+    setActiveCategory(category);
+  }
+  const filtredproducts =
+    activeCategory === "all"
+      ? products
+      : products.filter((product) => product.categorie === activeCategory);
   return (
     <main>
-      <Categories />
-      <CardComponent products={products} />
+      <Categories
+        activeCategory={activeCategory}
+        handleCategoryClick={handleCategoryClick}
+      />
+      <CardComponent products={filtredproducts} />
     </main>
   );
 }
