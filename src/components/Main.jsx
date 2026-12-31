@@ -51,15 +51,19 @@ function CardComponent({ products }) {
   );
 }
 
-export default function Main({ products }) {
+export default function Main({ products, searchTerm }) {
   const [activeCategory, setActiveCategory] = useState("all");
   function handleCategoryClick(category) {
     setActiveCategory(category);
   }
-  const filtredproducts =
-    activeCategory === "all"
-      ? products
-      : products.filter((product) => product.categorie === activeCategory);
+  const filtredproducts = products.filter((product) => {
+    const filtergen =
+      activeCategory === "all" || activeCategory === product.categorie;
+    const filterTitle = product.nume
+      .toLowerCase()
+      .includes(searchTerm.toLowerCase());
+    return filtergen & filterTitle;
+  });
   return (
     <main>
       <Categories

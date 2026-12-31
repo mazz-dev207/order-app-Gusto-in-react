@@ -1,4 +1,4 @@
-export default function Header() {
+export default function Header({ checkSearch, searchTerm }) {
   return (
     <header>
       <nav>
@@ -97,12 +97,14 @@ export default function Header() {
             <line x1="21" y1="21" x2="16.65" y2="16.65" />
           </svg>
           <input
+            value={searchTerm}
             type="text"
             placeholder="Cauută preparate, ingrediente sau categorii"
+            onChange={(e) => checkSearch(e.target.value)}
           />
         </div>
         <div className="nav-links">
-          <a href="/">
+          <a href="#footer">
             <svg
               xmlns="http://w3.org"
               viewBox="0 0 24 24"

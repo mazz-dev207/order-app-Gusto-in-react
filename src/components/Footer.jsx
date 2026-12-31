@@ -26,12 +26,18 @@ function MailIcon() {
 
 export default function Footer() {
   return (
-    <footer className="site-footer">
+    <footer className="site-footer" id="footer">
       <div className="footer-inner">
         <div className="footer-main">
           <section className="footer-brand" aria-label="Despre Gusto">
-            <a className="footer-logo" href="/" aria-label="Gusto - pagina principală">
-              <span className="footer-logo-mark" aria-hidden="true">G</span>
+            <a
+              className="footer-logo"
+              href="/"
+              aria-label="Gusto - pagina principală"
+            >
+              <span className="footer-logo-mark" aria-hidden="true">
+                G
+              </span>
               <span>GUSTO</span>
             </a>
             <p>
@@ -71,9 +77,15 @@ export default function Footer() {
           <section className="footer-column footer-follow">
             <h2>Ne găsești și aici</h2>
             <div className="footer-socials" aria-label="Rețele sociale">
-              <a href="#" aria-label="Facebook">f</a>
-              <a href="#" aria-label="Instagram">ig</a>
-              <a href="#" aria-label="TikTok">♪</a>
+              <a href="#" aria-label="Facebook">
+                f
+              </a>
+              <a href="#" aria-label="Instagram">
+                ig
+              </a>
+              <a href="#" aria-label="TikTok">
+                ♪
+              </a>
             </div>
             <p className="footer-green-note">
               <span aria-hidden="true">✦</span>

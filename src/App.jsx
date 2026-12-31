@@ -1,3 +1,4 @@
+import React from "react";
 import Header from "./components/Header";
 import Main from "./components/Main";
 import Footer from "./components/Footer";
@@ -5,10 +6,14 @@ import produse from "../produse.json";
 import "./App.css";
 
 function App() {
+  const [searchTerm, setSearchTerm] = React.useState("");
+  function checkSearch(inputConst) {
+    setSearchTerm(inputConst);
+  }
   return (
     <>
-      <Header />
-      <Main products={produse} />
+      <Header searchTerm={searchTerm} checkSearch={checkSearch} />
+      <Main products={produse} searchTerm={searchTerm} />
       <Footer />
     </>
   );
