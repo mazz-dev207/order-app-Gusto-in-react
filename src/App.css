@@ -328,6 +328,71 @@ main {
 .footer-legal a:hover {
   color: #fff;
 }
+.cart {
+  display: flex;
+  padding: 10px;
+  max-width: 500px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  background-color: white;
+}
+.title {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  border-bottom: solid 1px gray;
+  padding: 5px;
+}
+.title h2 {
+  font-size: 1.8rem;
+}
+.trash {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.trash svg {
+  width: 25px;
+  height: 25px;
+}
+.order {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px;
+}
+.order-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.order-details img {
+  width: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.order-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.amount {
+  width: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: gray;
+  border-radius: 99px;
+}
+.amount button {
+  all: unset;
+  cursor: pointer;
+}
 @media (max-width: 900px) {
   .footer-main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
